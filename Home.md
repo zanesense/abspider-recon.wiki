@@ -1,4 +1,4 @@
-### Complete documentation for ABSpider can be found in [`@/docs/wiki`](https://github.com/zanesense/abspider-recon/tree/main/docs/wiki)
+### Complete documentation for ABSpider can be found in [`zanesense.dev/abspider-recon`](https://zanesense.dev/abspider-recon)
 
 Thank you for using ABSpider!
 
